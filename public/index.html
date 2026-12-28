@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sigegn Co</title>
+<meta name="claude:search" content="Sigegn Co is a marketplace, similar to Upwork, where Ethiopian contractors bid on jobs posted by customers abroad. Post jobs, place bids, browse contractor profiles with sample projects and see the fee split. Mobile-friendly green and blue design.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--bg:#f3f6f4;--card:#fff;--tx:#0e1a13;--mu:#66736b;--bd:#e3eae5;--gr:#07a35a;--ye:#ffc233;--rd:#ef4a3a;--sh:0 8px 24px rgba(14,40,26,.08);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d130f;--card:#16201a;--tx:#eef3ef;--mu:#9aa8a0;--bd:#25322a;--gr:#2fd685;--sh:0 8px 24px rgba(0,0,0,.35);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d130f;--card:#16201a;--tx:#eef3ef;--mu:#9aa8a0;--bd:#25322a;--gr:#2fd685;--sh:0 8px 24px rgba(0,0,0,.35);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 'Inter',system-ui,-apple-system,Segoe UI,sans-serif;max-width:560px;margin:auto;padding:0 16px 110px}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 0 6px}
+h1{margin:0;font-size:26px;font-weight:800;letter-spacing:-1px}
+h1 i{font-style:normal;color:var(--gr)}
+.stripe{height:4px;width:64px;border-radius:2px;background:linear-gradient(90deg,var(--gr) 33%,var(--ye) 33% 66%,var(--rd) 66%);margin-bottom:16px}
+.seg{display:flex;background:var(--card);border:1px solid var(--bd);border-radius:999px;padding:3px;gap:3px;box-shadow:var(--sh)}
+.seg button{flex:1;border:0;background:none;color:var(--mu);padding:7px 10px;border-radius:999px;font:inherit;font-size:13px;font-weight:600}
+.seg button.on{background:var(--gr);color:#fff}
+nav{position:fixed;left:12px;right:12px;bottom:0;display:flex;justify-content:center;pointer-events:none;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}
+nav div{display:flex;max-width:520px;width:100%;background:var(--card);border:1px solid var(--bd);border-radius:999px;padding:5px;gap:2px;box-shadow:0 10px 30px rgba(14,40,26,.18);pointer-events:auto}
+nav button{flex:1;border:0;background:none;color:var(--mu);padding:10px 2px;border-radius:999px;font:inherit;font-size:12px;font-weight:600}
+nav button.on{color:#fff;background:var(--gr)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:16px;margin:12px 0;box-shadow:var(--sh)}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.mu{color:var(--mu);font-size:13px}
+.tag{font-size:11px;font-weight:600;background:color-mix(in srgb,var(--gr) 14%,transparent);border-radius:999px;padding:3px 10px;color:var(--gr)}
+.big{font-weight:700}
+input,select,textarea{width:100%;font:inherit;padding:11px 12px;border:1px solid var(--bd);border-radius:12px;background:var(--bg);color:var(--tx);margin:4px 0 10px}
+label{font-size:13px;color:var(--mu)}
+.btn{background:linear-gradient(135deg,var(--gr),#0b8f8a);color:#fff;border:0;border-radius:14px;padding:13px 16px;font:inherit;font-weight:700;width:100%;box-shadow:0 6px 16px rgba(7,163,90,.28)}
+.btn.sm{width:auto;padding:7px 14px;font-size:13px}
+.btn.o{background:none;color:var(--gr);border:1px solid var(--gr);box-shadow:none}
+.bar{display:flex;height:12px;border-radius:6px;overflow:hidden;margin:8px 0}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td{padding:5px 0;border-bottom:1px solid var(--bd)}td:last-child{text-align:right}
+.note{font-size:12.5px;color:var(--mu);border-left:3px solid var(--ye);padding-left:9px;margin:10px 0}
+.av{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--gr),#2f6fe0);color:#fff;display:grid;place-items:center;font-weight:700;flex:none}
+.pj{border-left:4px solid var(--ye)}
+.hero{background:linear-gradient(135deg,#07a35a,#0b6f9e);color:#fff;border-radius:22px;padding:20px;margin:4px 0 8px;box-shadow:var(--sh)}.hero h2{margin:0 0 4px;font-size:21px;font-weight:800;letter-spacing:-.5px}.hero p{margin:0;opacity:.9;font-size:14px}
+.msg{background:color-mix(in srgb,var(--ye) 25%,transparent);border-radius:12px;padding:10px 12px;font-size:13px;margin:8px 0}
+</style></head><body>
+<header><h1 style="display:flex;align-items:center;gap:8px"><svg width="32" height="32" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07a35a"/><stop offset="1" stop-color="#0b6f9e"/></linearGradient></defs><rect width="100" height="100" rx="26" fill="url(#lg)"/><path d="M68 33C68 20 32 20 32 37C32 52 68 47 68 63C68 80 32 80 32 67" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/><circle cx="76" cy="24" r="7" fill="#ffc233"/></svg><span>Sige<i>gn</i> Co</span></h1><div class="seg" style="width:180px"><button id="rC" onclick="setRole('c')">Customer</button><button id="rK" onclick="setRole('k')">Contractor</button></div></header>
+<div class="stripe"></div><div class="mu" style="margin:-6px 0 14px;font-weight:500">Sigegn · <i>when we find it</i><span id="who" style="float:right"></span></div>
+<main id="app"></main>
+<nav><div><button id="nJ" onclick="go('jobs')">Jobs</button><button id="nC" onclick="go('pros')">Contractors</button><button id="nM" onclick="go('me')">My profile</button><button id="nP" onclick="go('post')">Post job</button><button id="nF" onclick="go('fees')">Fees</button></div></nav>
+<script>
+const CUR={USD:'$',GBP:'£',SAR:'SAR ',KWD:'KWD ',JPY:'¥'};
+const FEES=[['Connection fee',25,'#0a7d3e'],['Platform fee',20,'#2f6fb0'],['Retention fee',10,'#8a5bb5'],['Disaster recovery, taxes & VAT',10,'#c8341f'],['Maintenance fee',5,'#d98a00'],['Location fee',5,'#4d8f8f'],['Contractor pay',20,'#1f5c33'],['Contractor bonus',5,'#f2b705']];
+const $=i=>document.getElementById(i),g=i=>$(i).value;
+let role='c',view='jobs',open=null,pro=null,uid=null,db=null,jobs=[],bids=[],pros=[],ready={},dirty=false,msg='Loading…';
+try{role=localStorage.getItem('sg_role')||'c'}catch(e){}
+const f=(n,c)=>(CUR[c]||'')+Number(n).toLocaleString(undefined,{maximumFractionDigits:c==='JPY'?0:2});
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const newId=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const me=()=>pros.find(p=>p.id===uid);
+function breakdown(b,c){const cust=b*1.25;
+return `<div class="bar">${FEES.map(r=>`<span style="width:${r[1]}%;background:${r[2]}"></span>`).join('')}</div>
+<table><tr><td><b>Customer pays</b> (budget + 25% connection)</td><td><b>${f(cust,c)}</b></td></tr>
+${FEES.map(r=>`<tr><td><span class="dot" style="background:${r[2]}"></span>${r[0]} · ${r[1]}%</td><td>${f(b*r[1]/100,c)}</td></tr>`).join('')}
+<tr><td><b>Contractor takes home</b> (pay + bonus)</td><td><b>${f(b*.25,c)}</b></td></tr></table>`}
+function toast(t){msg=t;draw();setTimeout(()=>{if(msg===t){msg='';draw()}},4000)}
+let token=null,uname='';
+try{token=localStorage.getItem('sg_t');uid=localStorage.getItem('sg_u');uname=localStorage.getItem('sg_n')||''}catch(e){}
+async function api(path,method,body){const r=await fetch('/api/'+path,{method:method||'GET',headers:{'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})},body:body?JSON.stringify(body):undefined});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'Request failed');return j}
+async function load(){try{const d=await api('data');jobs=d.jobs.sort((x,y)=>y.ts-x.ts);bids=d.bids;pros=d.pros;if(msg=='Loading…')msg='';refresh()}catch(e){msg='Could not reach the server.';draw()}}
+async function put(path,data,patch){if(!token){view='auth';draw();return false}
+try{const [col,id]=path.split('/');
+if(col=='jobs'&&patch)await api('jobs/'+id+'/accept','POST',data);else if(col=='jobs')await api('jobs','POST',data);else if(col=='bids')await api('bids','POST',data);else await api('pros','PUT',data);
+await load();return true}catch(e){toast(e.message);return false}}
+async function auth(mode){try{const j=await api(mode,'POST',{email:g('ae'),password:g('ap'),name:g('an')});token=j.token;uid=j.uid;uname=j.name;try{localStorage.setItem('sg_t',token);localStorage.setItem('sg_u',uid);localStorage.setItem('sg_n',uname||'')}catch(e){}view='jobs';msg='';draw()}catch(e){toast(e.message)}}
+function signOut(){token=null;uid=null;try{localStorage.removeItem('sg_t');localStorage.removeItem('sg_u')}catch(e){}draw()}
+function setRole(r){role=r;open=null;pro=null;try{localStorage.setItem('sg_role',r)}catch(e){}draw()}
+function go(v){view=v;open=null;pro=null;draw()}
+async function postJob(){if(!g('pt')||!(parseFloat(g('pb'))>0))return;const id=newId();
+if(await put('jobs/'+id,{id,title:g('pt'),cat:g('pc'),budget:parseFloat(g('pb')),cur:g('pcur'),desc:g('pd'),uid:uid||'guest',won:null,ts:Date.now()})){view='jobs';draw()}}
+async function placeBid(jid){const a=parseFloat(g('ba'));if(!a||a<=0)return;const id=newId();
+await put('bids/'+id,{id,jobId:jid,uid:uid||'guest',name:g('bn')||'Contractor',amt:a,note:g('bt'),ts:Date.now()})}
+async function accept(jid,bid){await put('jobs/'+jid,{won:bid},true)}
+function readMe(){const m=me()||{};return{id:uid,name:g('mn')||m.name||'Contractor',cat:g('mc'),loc:g('ml'),rate:parseFloat(g('mr'))||0,cur:'USD',lang:g('mg')||'English',skills:g('ms').split(',').map(s=>s.trim()).filter(Boolean),bio:g('mb'),rating:m.rating||'New',jobs:m.jobs||0,work:m.work||[]}}
+async function saveMe(){if(await put('pros/'+uid,readMe())){view='pros';pro=uid;draw()}}
+async function addWork(){const m=readMe();if(g('wt')&&parseFloat(g('wp'))>0)m.work=[...m.work,{t:g('wt'),d:g('wd'),amt:parseFloat(g('wp')),cur:g('wc')}];await put('pros/'+uid,m)}
+function refresh(){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName)){dirty=true;return}draw()}
+document.addEventListener('focusout',()=>setTimeout(()=>{const a=document.activeElement;if(dirty&&!(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))){dirty=false;draw()}},150));
+function draw(){
+rC.className=role=='c'?'on':'';rK.className=role=='k'?'on':'';
+if(role=='k'&&view=='post')view='jobs';if(role=='c'&&view=='me')view='jobs';
+nJ.className=view=='jobs'?'on':'';nP.className=view=='post'?'on':'';nF.className=view=='fees'?'on':'';nC.className=view=='pros'?'on':'';nM.className=view=='me'?'on':'';
+nP.style.display=role=='c'?'':'none';nM.style.display=role=='k'?'':'none';
+$('who').innerHTML=uid?`${esc(uname)} · <a href="#" onclick="signOut();return false" style="color:var(--gr)">Sign out</a>`:`<a href="#" onclick="view='auth';draw();return false" style="color:var(--gr)">Sign in</a>`;
+let h=msg?`<div class="msg">${esc(msg)}</div>`:'';
+if(view=='auth'){h+=`<div class="card"><b>Sign in or create an account</b><br><br><label>Name (new accounts)</label><input id="an"><label>Email</label><input id="ae" type="email"><label>Password (8+ characters)</label><input id="ap" type="password"><button class="btn" onclick="auth('login')">Sign in</button><button class="btn o" style="margin-top:8px" onclick="auth('signup')">Create account</button></div>`}
+else if(view=='pros'){const p=pros.find(x=>x.id==pro);
+if(p){h+=`<p><a href="#" onclick="pro=null;draw();return false" style="color:var(--gr)">← All contractors</a></p>
+<div class="card"><div class="row" style="align-items:center;justify-content:flex-start;gap:12px"><div class="av">${esc((p.name||'?')[0])}</div><div><b>${esc(p.name)}</b><div class="mu">${esc(p.cat)} · ${esc(p.loc)}</div></div></div>
+<p>${esc(p.bio)}</p><div>${(p.skills||[]).map(s=>`<span class="tag">${esc(s)}</span> `).join('')}</div>
+<table style="margin-top:10px"><tr><td>Rating</td><td>${p.rating=='New'?'New':'★ '+esc(p.rating)}</td></tr><tr><td>Projects completed</td><td>${esc(p.jobs)}</td></tr><tr><td>Rate</td><td>${f(p.rate,p.cur)}/hr</td></tr><tr><td>Languages</td><td>${esc(p.lang)}</td></tr></table>
+${p.id===uid?`<button class="btn o" style="margin-top:12px" onclick="setRole('k');go('me')">Edit my profile</button>`:''}</div>
+<b>Sample projects</b>${(p.work||[]).map(w=>`<div class="card pj"><div class="row"><b>${esc(w.t)}</b><span class="big">${f(w.amt,w.cur)}</span></div><div class="mu">${esc(w.d)}</div></div>`).join('')||'<p class="mu">No sample projects yet.</p>'}`}
+else{h+=`<p class="mu">Ethiopian contractors ready to work with you.</p>`+(pros.map(p=>`<div class="card" onclick="pro='${esc(p.id)}';draw()"><div class="row" style="align-items:center;justify-content:flex-start;gap:12px"><div class="av">${esc((p.name||'?')[0])}</div><div style="flex:1"><b>${esc(p.name)}</b><div class="mu">${esc(p.cat)} · ${esc(p.loc)}</div></div><div style="text-align:right"><div class="big">${p.rating=='New'?'New':'★ '+esc(p.rating)}</div><div class="mu">${esc(p.jobs)} jobs</div></div></div></div>`).join('')||'<p class="mu">No contractors yet. Switch to Contractor and create the first profile.</p>')}}
+else if(view=='fees'){h+=`<div class="card"><b>How a project’s money splits</b><div class="mu">Based on a ${f(1000,'USD')} project budget</div>${breakdown(1000,'USD')}</div>
+<div class="note">Customer pays the budget plus a 25% connection fee. The budget itself splits 100% across the lines above, so the contractor takes home pay (20%) plus bonus (5%) = 25%.</div>`}
+else if(view=='me'){const m=me()||{name:'',cat:'Design',loc:'',rate:'',bio:'',skills:[],lang:'',work:[]};const cats=['Design','Web & Software','Translation','Architecture','Other'];
+h+=`<div class="card"><b>Your contractor profile</b><br><br><label>Name or studio</label><input id="mn" value="${esc(m.name)}">
+<label>Category</label><select id="mc">${cats.map(c=>`<option${c==m.cat?' selected':''}>${c}</option>`).join('')}</select>
+<label>Location</label><input id="ml" value="${esc(m.loc)}" placeholder="e.g. Addis Ababa">
+<label>Hourly rate (USD)</label><input id="mr" type="number" inputmode="decimal" value="${esc(m.rate||'')}">
+<label>Languages</label><input id="mg" value="${esc(m.lang)}" placeholder="Amharic, English">
+<label>Skills (comma separated)</label><input id="ms" value="${esc((m.skills||[]).join(', '))}">
+<label>About you</label><textarea id="mb" rows="3">${esc(m.bio)}</textarea>
+<button class="btn" onclick="saveMe()">Save profile</button></div>
+<div class="card"><b>Sample projects</b>${(m.work||[]).map(w=>`<div class="pj" style="margin:10px 0;padding-left:10px"><b>${esc(w.t)}</b> <span class="mu">${f(w.amt,w.cur)}</span></div>`).join('')}<br>
+<label>Project title</label><input id="wt"><label>What you did</label><input id="wd"><label>Price</label><input id="wp" type="number" inputmode="decimal"><label>Currency</label><select id="wc">${Object.keys(CUR).map(c=>`<option>${c}</option>`).join('')}</select>
+<button class="btn o" onclick="addWork()">Add project</button></div>`}
+else if(view=='post'){h+=`<div class="card"><b>Post a job</b><br><br><label>Title</label><input id="pt" placeholder="What do you need done?">
+<label>Category</label><select id="pc"><option>Design</option><option>Web</option><option>Translation</option><option>Software</option><option>Construction</option><option>Other</option></select>
+<label>Budget</label><input id="pb" type="number" inputmode="decimal" placeholder="e.g. 1000">
+<label>Pay in</label><select id="pcur"><option value="USD">US dollar</option><option value="GBP">British pound</option><option value="SAR">Saudi riyal</option><option value="KWD">Kuwaiti dinar</option><option value="JPY">Japanese yen</option></select>
+<label>Description</label><textarea id="pd" rows="3"></textarea><button class="btn" onclick="postJob()">Publish job</button></div>`}
+else if(open){const j=jobs.find(x=>x.id==open);
+if(!j){open=null;return draw()}
+const jb=bids.filter(b=>b.jobId===j.id).sort((a,b)=>a.ts-b.ts),mine=j.uid===uid;
+h+=`<p><a href="#" onclick="open=null;draw();return false" style="color:var(--gr)">← All jobs</a></p><div class="card"><span class="tag">${esc(j.cat)}</span><h3 style="margin:6px 0">${esc(j.title)}</h3><div class="mu">${esc(j.desc)}</div><p class="big">Budget ${f(j.budget,j.cur)}</p></div>
+<b>Bids (${jb.length})</b>${jb.map(b=>`<div class="card"><div class="row"><a href="#" onclick="view='pros';pro='${esc(b.uid)}';open=null;draw();return false" style="color:var(--gr)"><b>${esc(b.name)}</b></a><span class="big">${f(b.amt,j.cur)}</span></div><div class="mu">${esc(b.note)}</div>
+${j.won===b.id?'<p class="big" style="color:var(--gr)">Accepted ✓</p>'+breakdown(b.amt,j.cur):(mine&&!j.won?`<button class="btn sm" style="margin-top:8px" onclick="accept('${j.id}','${b.id}')">Accept bid</button>`:'')}</div>`).join('')||'<p class="mu">No bids yet.</p>'}
+${role=='k'&&!j.won?`<div class="card"><b>Place your bid</b><br><br><label>Your name</label><input id="bn" value="${esc((me()||{}).name||'')}"><label>Amount (${j.cur})</label><input id="ba" type="number" inputmode="decimal"><label>Note</label><input id="bt"><button class="btn" onclick="placeBid('${j.id}')">Submit bid</button></div>`:''}`}
+else{h+=`<div class="hero"><h2>${role=='c'?'Hire Ethiopia’s best talent':'Win work from clients worldwide'}</h2><p>${role=='c'?'Post a job, compare bids and pay in your own currency.':'Browse open jobs and bid in minutes.'}</p></div>`+(jobs.map(j=>{const n=bids.filter(b=>b.jobId===j.id).length;return `<div class="card" onclick="open='${esc(j.id)}';draw()"><div class="row"><span class="tag">${esc(j.cat)}</span><span class="mu">${n} bid${n==1?'':'s'}${j.won?' · awarded':''}</span></div><div style="margin:6px 0"><b>${esc(j.title)}</b></div><div class="big">${f(j.budget,j.cur)}</div></div>`}).join('')||'<p class="mu">No jobs yet. Switch to Customer and post the first one.</p>')}
+$('app').innerHTML=h}
+draw();load();setInterval(()=>{if(!document.hidden)load()},10000);
+</script></body></html>
